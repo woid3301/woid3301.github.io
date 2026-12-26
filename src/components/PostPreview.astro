@@ -1,0 +1,29 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { formatDate } from '../utils/formatDate';
+import { tagToSlug } from '../utils/tags';
+
+interface Props {
+  post: CollectionEntry<'posts'>;
+}
+
+const { post } = Astro.props;
+const { data } = post;
+---
+
+<article class="post-item">
+  <h2 class="post-item__title">
+    <a href={`/posts/${post.id}/`}>{data.title}</a>
+  </h2>
+  <p class="post-item__meta">
+    <time datetime={data.pubDate.toISOString()}>{formatDate(data.pubDate)}</time>
+  </p>
+  <p class="post-item__description">{data.description}</p>
+  {data.tags.length > 0 ? (
+    <p class="post-item__tags">
+      {data.tags.map((tag, index) => (
+        <>{index > 0 ? ' ' : ''}<a href={`/posts/tags/${tagToSlug(tag)}/`}>#{tag}</a></>
+      ))}
+    </p>
+  ) : null}
+</article>

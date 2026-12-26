@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PostPreview from '../../components/PostPreview.astro';
+import { getCollection } from 'astro:content';
+import { SITE } from '../../data/site';
+
+const posts = (await getCollection('posts')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+---
+
+<BaseLayout title="Posts" description={`${SITE.description} Notes, essays, and field notes.`}>
+  <article class="article">
+    <header class="page-header">
+      <h1>Posts</h1>
+      <p class="page-header__lead"><a href="/posts/tags/">Browse by tag</a>.</p>
+    </header>
+    <div class="post-list">
+      {posts.map((post) => (
+        <PostPreview post={post} />
+      ))}
+    </div>
+  </article>
+</BaseLayout>

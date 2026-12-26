@@ -1,0 +1,37 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import { render } from 'astro:content';
+import type { CollectionEntry } from 'astro:content';
+import { formatDate } from '../utils/formatDate';
+import { tagToSlug } from '../utils/tags';
+
+interface Props {
+  post: CollectionEntry<'posts'>;
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+const { data } = post;
+---
+
+<BaseLayout title={data.title} description={data.description}>
+  <article class="article">
+    <a class="article__back" href="/posts/">← All posts</a>
+    <header class="article__head">
+      <h1 class="article__title">{data.title}</h1>
+      <p class="article__meta">
+        <time datetime={data.pubDate.toISOString()}>{formatDate(data.pubDate)}</time>
+        {data.tags.length > 0 ? (
+          <span>
+            · {data.tags.map((tag, index) => (
+              <>{index > 0 ? ' ' : ''}<a href={`/posts/tags/${tagToSlug(tag)}/`}>#{tag}</a></>
+            ))}
+          </span>
+        ) : null}
+      </p>
+    </header>
+    <div class="prose">
+      <Content />
+    </div>
+  </article>
+</BaseLayout>

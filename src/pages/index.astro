@@ -1,0 +1,70 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+---
+
+<BaseLayout title="Home" description={SITE.description}>
+  <article class="home">
+    <img
+      class="home__avatar"
+      src="/images/kiyohime.jpg"
+      width="180"
+      height="180"
+      alt="Kiyohime"
+    />
+    <h2 style="text-align: center;">
+      <i>topoi</i>
+    </h2>
+
+    <h2>
+      About me
+    </h2>
+
+    <p>
+      Hi — I am <strong>Woid</strong>, a <strong>part-time student</strong> based in <strong>Vietnam</strong>. 
+    </p>  
+
+    <p>  
+      This is my little corner on the internet: a place for sharing my thoughts.
+    </p>
+
+    <p>
+      My pronouns are <strong>he/him</strong>.
+    </p>
+
+    <h2>
+      What I write about?
+    </h2>
+
+    <p>
+      I enjoy sharing ideas about philosophy, mathematics, theoretical physics, coding, computer science.
+    </p>
+
+    <p>
+      My research interests lie in mathematical physics, approached through the lenses of algebra and geometry.
+    </p>
+
+    <p>
+      I write in either English or Vietnamese.
+    </p>
+
+    <h2>
+      Links
+    </h2>
+    <p>
+      Email: <a href="mailto:woiid34@tuta.io">woiid34@tuta.io</a> <br>
+      Discord: <a href="https://discord.com/users/1127876442705907752" target="_blank" rel="noopener">woiid34</a> <br>
+      Youtube: <a href="https://www.youtube.com/@woid43" target="_blank" rel="noopener">@woid43</a> <br>
+      Twitter: <a href="https://x.com/irk21j" target="_blank" rel="noopener">@irk21j</a> <br>
+      GitHub: <a href="https://github.com/woid3301" target="_blank" rel="noopener">@woid3301</a>
+    </p>
+
+    <hr/>
+
+    <p>
+      See <a href="/posts/">posts</a> for recent notes, or <a href="/misc/">miscellaneous</a> for everything else.
+    </p>
+
+    <hr/>
+  </article>
+</BaseLayout>

@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PostPreview from '../../../components/PostPreview.astro';
+import { getCollection } from 'astro:content';
+import { getAllTags, tagToSlug } from '../../../utils/tags';
+import { SITE } from '../../../data/site';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('posts');
+  const tags = getAllTags(posts);
+  return tags.map((tag) => ({
+    params: { tag: tag.slug },
+    props: { tag },
+  }));
+}
+
+const { tag } = Astro.props;
+const allPosts = await getCollection('posts');
+const posts = allPosts
+  .filter((post) => post.data.tags.some((t) => tagToSlug(t) === tag.slug))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+---
+
+<BaseLayout title={`Tag: ${tag.name}`} description={`${SITE.description} Posts tagged ${tag.name}.`}>
+  <article class="article">
+    <a class="article__back" href="/posts/tags/">← All tags</a>
+    <header class="page-header">
+      <h1>#{tag.name}</h1>
+      <p class="page-header__lead">{posts.length} {posts.length === 1 ? 'post' : 'posts'} with this tag.</p>
+    </header>
+    <div class="post-list">
+      {posts.map((post) => (
+        <PostPreview post={post} />
+      ))}
+    </div>
+  </article>
+</BaseLayout>

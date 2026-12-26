@@ -1,0 +1,31 @@
+---
+import { NAV_ITEMS } from '../data/navigation';
+import type { NavItem } from '../data/navigation';
+
+interface Props {
+  items?: NavItem[];
+}
+
+const { items = NAV_ITEMS } = Astro.props;
+const currentPath = Astro.url.pathname;
+const isActive = (item: NavItem) =>
+  !item.newTab && (currentPath === item.href || currentPath.startsWith(item.href));
+---
+
+<nav id="site-nav" class="site-nav" aria-label="Primary">
+  <ul class="site-nav__list">
+    {items.map((item) => (
+      <li>
+        <a
+          class:list={['site-nav__link', { 'is-active': isActive(item) }]}
+          href={item.href}
+          target={item.newTab ? '_blank' : undefined}
+          rel={item.newTab ? 'noopener' : undefined}
+          aria-current={isActive(item) ? 'page' : undefined}
+        >
+          {item.label}
+        </a>
+      </li>
+    ))}
+  </ul>
+</nav>

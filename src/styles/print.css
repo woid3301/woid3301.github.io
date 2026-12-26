@@ -1,0 +1,71 @@
+@media print {
+  body {
+    display: block;
+    color: #000;
+    background: #fff;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  p,
+  a,
+  span,
+  li,
+  time,
+  strong,
+  .prose,
+  .prose * {
+    color: #000 !important;
+  }
+
+  .site-header,
+  .site-footer,
+  .skip-link,
+  .nav-toggle,
+  .theme-toggle,
+  .container {
+    width: 100%;
+    max-width: none;
+  }
+
+  .site-main {
+    padding: 0;
+  }
+
+  .article,
+  .home {
+    max-width: none;
+  }
+
+  .page-header,
+  .article__head {
+    border-color: #bbb;
+  }
+
+  a {
+    text-decoration: none;
+  }
+
+  .prose pre {
+    color: #000;
+    background: #f4f4f4;
+    border: 1px solid #ccc;
+  }
+
+  .prose code {
+    color: #000;
+    background: #f4f4f4;
+  }
+
+  .placeholder {
+    background: #fff;
+    border: 1px solid #999;
+  }
+
+  .post-list > * {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
