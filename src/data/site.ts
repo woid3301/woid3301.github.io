@@ -1,6 +1,6 @@
 export const SITE = {
-  name: 'woid34',
-  title: 'woid34',
+  name: 'Woid',
+  title: 'Woid',
   description:
     'My Personal Site',
 };

@@ -1,4 +1,4 @@
-const STORAGE_KEY = 'fieldnotes-theme';
+const STORAGE_KEY = 'personal-site';
 type Theme = 'light' | 'dark';
 
 function getStoredTheme(): Theme | null {

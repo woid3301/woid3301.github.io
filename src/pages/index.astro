@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { SITE } from '../data/site';
+import Icon from '../components/Icon.astro';
 ---
 
 <BaseLayout title="Home" description={SITE.description}>
@@ -12,8 +13,9 @@ import { SITE } from '../data/site';
       height="180"
       alt="Kiyohime"
     />
+
     <h2 style="text-align: center;">
-      <i>topoi</i>
+      <strong>Woid</strong>
     </h2>
 
     <h2>
@@ -41,25 +43,26 @@ import { SITE } from '../data/site';
     </p>
 
     <p>
-      My research interests lie in mathematical physics, approached through the lenses of algebra and geometry.
+      My research interests lie in <strong><a href="https://www.britannica.com/science/quantum-mechanics-physics" target="_blank" rel="noopener">mathematical physics</a></strong>, approached through the lenses of <strong>algebra</strong> and <strong>geometry</strong>.
     </p>
 
     <p>
-      I write in either English or Vietnamese.
+      I write in either <strong>English</strong> or <strong>Vietnamese</strong>.
     </p>
 
     <h2>
       Links
     </h2>
+
     <p>
-      Email: <a href="mailto:woiid34@tuta.io">woiid34@tuta.io</a> <br>
-      Discord: <a href="https://discord.com/users/1127876442705907752" target="_blank" rel="noopener">woiid34</a> <br>
-      Youtube: <a href="https://www.youtube.com/@woid43" target="_blank" rel="noopener">@woid43</a> <br>
-      Twitter: <a href="https://x.com/irk21j" target="_blank" rel="noopener">@irk21j</a> <br>
-      GitHub: <a href="https://github.com/woid3301" target="_blank" rel="noopener">@woid3301</a>
+      Email: <a href="mailto:woiid34@tuta.io"><Icon name="email" />woiid34@tuta.io</a> <br>
+      Discord: <a href="https://discord.com/users/1127876442705907752" target="_blank" rel="noopener"><Icon name="discord" />woiid34</a> <br>
+      Youtube: <a href="https://www.youtube.com/@woid43" target="_blank" rel="noopener"><Icon name="youtube" />@woid43</a> <br>
+      Twitter: <a href="https://x.com/irk21j" target="_blank" rel="noopener"><Icon name="twitter" />@irk21j</a> <br>
+      GitHub: <a href="https://github.com/woid3301" target="_blank" rel="noopener"><Icon name="github" />@woid3301</a>
     </p>
 
-    <hr/>
+    <hr>
 
     <p>
       See <a href="/posts/">posts</a> for recent notes, or <a href="/misc/">miscellaneous</a> for everything else.
