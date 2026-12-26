@@ -196,6 +196,7 @@
 
 .site-footer__copy a {
   color: var(--muted);
+  text-align: left;
   text-decoration: underline;
   text-decoration-color: var(--border);
 }

@@ -25,7 +25,7 @@
 :root[data-theme="dark"] {
   color-scheme: dark;
 
-  --bg: #0b0f17;
+  --bg: #080B12;
   --surface: #111827;
   --text: #d6dee9;
   --heading: #f5f8fc;
@@ -37,7 +37,7 @@
   --code-bg: #162033;
   --pre-bg: #070b12;
   --pre-text: #dbe8f5;
-  --header-bg: rgba(11, 15, 23, 0.86);
+  --header-bg: rgba(8, 11, 18, 0.86);
   --focus: #69d7ff;
 }
 

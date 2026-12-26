@@ -26,7 +26,7 @@ function updateToggle(theme: Theme): void {
 function applyTheme(theme: Theme): void {
   document.documentElement.dataset.theme = theme;
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute('content', theme === 'dark' ? '#0b0f17' : '#ffffff');
+  if (meta) meta.setAttribute('content', theme === 'dark' ? '#080B12' : '#ffffff');
   updateToggle(theme);
 }
 

@@ -18,9 +18,13 @@ const year = new Date().getFullYear();
           >{item.label}</a>
         </li>
       ))}
+      <li>
+        <a class="site-footer__link" href="/rss.xml">RSS</a>
+      </li>
     </ul>
     <p class="site-footer__copy">
-      © {year} {SITE.name}. Powered by <a href="https://astro.build" target="blank" rel="noopener">Astro</a>.
+      © {year} {SITE.name}. Powered by <a href="https://astro.build" target="blank" rel="noopener">Astro</a>.<br>
+      This website is open source.
     </p>
   </div>
 </footer>
