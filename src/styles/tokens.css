@@ -14,6 +14,7 @@
   --pre-bg: #0b2430;
   --pre-text: #dff4ff;
   --header-bg: rgba(255, 255, 255, 0.94);
+  --backdrop: rgba(255, 255, 255, 0.86);
   --focus: #087ea4;
 
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -38,6 +39,7 @@
   --pre-bg: #070b12;
   --pre-text: #dbe8f5;
   --header-bg: rgba(8, 11, 18, 0.86);
+  --backdrop: rgba(8, 11, 18, 0.86);
   --focus: #69d7ff;
 }
 
