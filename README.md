@@ -1,8 +1,7 @@
-A simple, text-first personal website built with [Astro](https://astro.build).
+A simple, text-first personal website I built in my spare time.
 
-## Tech stack
+## Tech Stack
 - [Astro](https://astro.build) (static output)
 - TypeScript
 - Plain CSS
 - Markdown for post contents
-
